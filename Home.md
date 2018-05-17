@@ -1,4 +1,4 @@
-## Welcome to the LegendOfMountainSea wiki!
+### Welcome to the LegendOfMountainSea wiki!
 
 **There's a number of ways you can get involved, and we need volunteer to help this game come to fruition. If you are:**
 
